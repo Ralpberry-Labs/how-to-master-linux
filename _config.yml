@@ -1,0 +1,6 @@
+title: "How to Master Linux: The Complete 2027 Roadmap for Linux and the Command Line"
+description: "How to master Linux and the command line in 2027: a free staged roadmap covering terminal basics, grep/sed/awk, permissions, bash scripting, systemd, networking, security and performance, with free books, Bandit practice, certifications and projects."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
